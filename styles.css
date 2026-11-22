@@ -182,14 +182,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .home-hero{align-items:flex-end}
 .home-hero .hero-banner-content{padding:30px 0 34px}
 .home-hero h1{width:auto;max-width:100%;white-space:nowrap;font-size:clamp(2rem,4.4vw,4rem)}
-.home-hero .award-sticker{left:28px;right:auto;top:24px;bottom:auto;transform:rotate(-9deg);animation:none}
 @media(max-width:760px){
   .home-hero{min-height:clamp(260px,72vw,340px)}
   .home-hero .hero-banner-image{object-position:center center}
   .home-hero .hero-banner-content{width:calc(100% - 28px);padding:24px 0 30px}
   .home-hero h1{max-width:100%;font-size:clamp(1rem,5.5vw,1.55rem);letter-spacing:-.04em}
-  .home-hero .award-sticker{left:14px;right:auto;top:14px;width:70px;height:70px}
 }
+.home-hero h1{white-space:normal;max-width:14ch;font-size:clamp(1.7rem,3.6vw,3.1rem)}
+@media(max-width:760px){.home-hero h1{max-width:100%;font-size:clamp(1.3rem,6vw,2rem);white-space:normal}}
+.hero-tagline{margin:10px 0 0;font-size:clamp(.95rem,1.4vw,1.15rem);font-weight:600;letter-spacing:.02em;color:#ffb86b;text-transform:uppercase}
 
 .home-game-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:22px}
 .home-game-contact .game-teaser,.home-game-contact .home-callout{height:100%;min-height:260px;margin:0}
